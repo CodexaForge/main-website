@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Viewport for responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Title -->
+    <title>CodexaForge | Expert Full Stack Web Development Solutions</title>
+
+    <!-- SEO Meta Description -->
+    <meta
+      name="description"
+      content="CodexaForge is a professional web development company with 3+ years of experience. We build modern, scalable websites and applications that help your business grow. Learn more about our services, team, and why we’re the right choice for your next project."
+    />
+
+    <!-- Author -->
+    <meta name="author" content="CodexaForge Team" />
+
+    <!-- Keywords (optional, not used much by Google but okay to include) -->
+    <meta
+      name="keywords"
+      content="web development, full stack, frontend, backend, CodexaForge, website design, custom apps"
+    />
+
+    <!-- Open Graph (for Facebook, LinkedIn, WhatsApp etc.) -->
+    <meta
+      property="og:title"
+      content="CodexaForge | Custom Web & App Development Solutions"
+    />
+    <meta
+      property="og:description"
+      content="CodexaForge is a team of experienced full stack developers delivering high-quality websites, web apps, and backend solutions for businesses of all sizes."
+    />
+    <meta
+      property="og:image"
+      content="https://www.codexaforge.com/Assets/Images/og-image.png"
+    />
+    <meta property="og:url" content="https://www.codexaforge.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CodexaForge" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="CodexaForge | Custom Web & App Development Solutions"
+    />
+    <meta
+      name="twitter:description"
+      content="CodexaForge builds modern websites and apps with clean code and full stack expertise. Check out our services and pricing."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.codexaforge.com/Assets/Images/summary-large-image.png"
+    />
+
+    <!-- Compatibility -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Search Engine Indexing -->
+    <meta name="robots" content="index, follow" />
+
+    <!-- Preload Hero Image for faster LCP -->
+    <link rel="preload" as="image" href="Assets/Images/hero-image.jpg" />
+
+    <link
+      rel="shortcut icon"
+      href="Assets/Images/Codexa-Favicon.png"
+      type="image/x-icon"
+    />
+
+    <!-- Tailwind CDN -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS (Animate on Scroll Library) CDN for scroll effects -->
+
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="relative bg-[#0a0a0a] text-white">
+    <header
+      id="navber"
+      class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-2 sm:py-4 md:py-7 lg:py-10"
+    >
+      <!-- Navbar -->
+      <div class="w-full px-4 sm:px-6 md:px-10 lg:px-12">
+        <div
+          id="navWrapper"
+          class="mx-auto max-w-[100vw] transition-all duration-300 ease-in-out"
+        >
+          <nav
+            id="mainNav"
+            class="relative animate-navbar-slide-reveal flex justify-between items-center bg-[#101010] sm:w-[80%] md:w-[90%] lg:w-[100%] max-w-[100vw] rounded-full px-2 py-2 sm:px-3 sm:py-3 md:px-4 md:py-4 lg:px-5 lg:py-5 mx-auto shadow-[0_6px_60px_rgba(0,0,0)] border border-[rgb(54,54,54)] transition-all duration-300 ease-in-out"
+          >
+            <!-- Logo -->
+            <picture
+              class="absolute top-4 left-5 w-12 h-12 object-cover rounded-full"
+            >
+              <source
+                srcset="Assets/Images/Codexa-Logo.avif"
+                type="image/avif"
+              />
+              <source
+                srcset="Assets/Images/Codexa-Logo.webp"
+                type="image/webp"
+              />
+              <img src="Assets/Images/Codexa-Logo.png" alt="Codexa Logo" />
+            </picture>
+
+            <!-- Hamburger Button (Mobile) -->
+            <button
+              id="menu-btn"
+              class="text-white text-2xl sm:hidden focus:outline-none"
+            >
+              ☰
+            </button>
+
+            <!-- Navigation Links (Desktop) -->
+            <div
+              class="hidden sm:flex gap-4 text-xs sm:text-sm md:text-base lg:text-[20px] mx-auto"
+            >
+              <a href="#hero" class="relative group transition"
+                >Home
+                <span
+                  class="absolute left-0 -bottom-1 h-[2px] w-0 bg-[rgb(250,204,21)] transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+              <a href="#about" class="relative group transition"
+                >About
+                <span
+                  class="absolute left-0 -bottom-1 h-[2px] w-0 bg-[rgb(250,204,21)] transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+              <a href="#services" class="relative group transition"
+                >Services
+                <span
+                  class="absolute left-0 -bottom-1 h-[2px] w-0 bg-[rgb(250,204,21)] transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+              <a href="#portfolio" class="relative group transition"
+                >Portfolio
+                <span
+                  class="absolute left-0 -bottom-1 h-[2px] w-0 bg-[rgb(250,204,21)] transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+              <a href="#faq" class="relative group transition"
+                >FAQ
+                <span
+                  class="absolute left-0 -bottom-1 h-[2px] w-0 bg-[rgb(250,204,21)] transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+              <a href="#contact" class="relative group transition"
+                >Contact
+                <span
+                  class="absolute left-0 -bottom-1 h-[2px] w-0 bg-[rgb(250,204,21)] transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+            </div>
+
+            <!-- Pricing Button (Desktop) -->
+            <div
+              class="hover:translate-y-[-6px] hover:shadow-[0_4px_15px_rgba(251,191,36,0.5)] transition-transform duration-200 bg-yellow-400 hidden sm:flex items-center px-4 py-2 rounded-full text-black text-xs sm:text-sm md:text-base lg:text-lg cursor-pointer"
+            >
+              <a href="pricing.html">Pricing</a>
+            </div>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden flex-col items-center text-center gap-3 bg-[#101010] w-[90%] mx-auto rounded-lg py-4 px-6 shadow-lg border border-gray-700 text-sm transition-all duration-300"
+      >
+        <a
+          href="#hero"
+          class="hover:text-yellow-400 transition mobile-menu-link"
+          >Home</a
+        >
+        <a
+          href="#about"
+          class="hover:text-yellow-400 transition mobile-menu-link"
+          >About</a
+        >
+        <a
+          href="#services"
+          class="hover:text-yellow-400 transition mobile-menu-link"
+          >Services</a
+        >
+        <a
+          href="#portfolio"
+          class="hover:text-yellow-400 transition mobile-menu-link"
+          >Portfolio</a
+        >
+        <a href="#faq" class="hover:text-yellow-400 transition mobile-menu-link"
+          >FAQ</a
+        >
+        <a
+          href="#contact"
+          class="hover:text-yellow-400 transition mobile-menu-link"
+          >Contact</a
+        >
+        <a
+          href="pricing.html"
+          class="text-black bg-yellow-400 text-center rounded-full py-2 px-4 w-full max-w-[200px] mobile-menu-link"
+          >Pricing</a
+        >
+      </div>
+    </header>
+    <div class="h-[90px] sm:h-[96px] md:h-[80px] lg:h-[180px] xl:h-[0px]"></div>
+    <main>
+      <section
+        id="hero"
+        class="py-16 sm:py-28 md:py-40 lg:py-56 xl:py-72 2xl:py-96"
+      >
+        <div
+          class="absolute top-0 left-0 w-full h-screen hidden md:block -z-10 bg-[url('Assets/Images/hero-image.jpg')] bg-cover bg-center opacity-30 bg-no-repeat"
+        ></div>
+        <div class="max-w-4xl mx-auto text-center">
+          <h1
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-4 whitespace-normal"
+          >
+            We Build <span class="typed-word text-[rgb(250,204,21)]"></span
+            ><span class="cursor">|</span> Websites
+          </h1>
+
+          <p class="text-base md:text-lg lg:text-xl mb-6 font-bold">
+            We are full-stack developers who turn your ideas into powerful,
+            interactive websites — from sleek frontends using HTML, CSS, and
+            JavaScript to robust backends with databases, APIs, and
+            authentication.
+          </p>
+
+          <div class="flex gap-3 justify-center relative">
+            <a
+              href="pricing.html"
+              aria-label="Order directly from CodexaForge pricing page"
+              title="Order Directly from CodexaForge"
+              class="flex justify-center items-center min-w-[160px] min-h-[48px] bg-[rgb(255,115,18)] hover:bg-[rgb(250,204,21)] text-black font-semibold py-3 px-6 rounded-lg shadow-md transition text-sm md:text-base lg:text-lg"
+            >
+              Order Directly
+            </a>
+
+            <!-- External link: ✅ 'rel' is correct -->
+            <a
+              href="https://www.fiverr.com/codexa696"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Order website development service from CodexaForge on Fiverr"
+              title="Order on Fiverr"
+              class="flex justify-center items-center min-w-[160px] min-h-[48px] relative text-[rgb(250,204,21)] hover:text-[rgb(250,204,21)] font-semibold py-3 px-6 rounded-lg transition group text-sm md:text-base lg:text-lg"
+            >
+              <span class="relative inline-block">
+                Order on Fiverr
+                <span
+                  class="absolute left-0 -bottom-[1px] h-[2px] w-full scale-x-0 origin-left bg-white transition-transform duration-300 group-hover:scale-x-100"
+                ></span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="md:pb-16" id="about">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+          <h2
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-4 text-center text-[rgb(250,204,21)]"
+          >
+            About Us
+          </h2>
+          <p class="text-base md:text-lg lg:text-xl text-gray-400 mb-6">
+            Hi! We're
+            <span
+              class="text-base md:text-lg lg:text-xl text-grey-400 mb-6 text-white font-semibold"
+              >Full Stack Web Developers</span
+            >
+            who turn your ideas into powerful, interactive web applications.We
+            specialize in both
+            <span
+              class="text-base md:text-lg lg:text-xl text-grey-400 mb-6 text-white font-semibold"
+              >frontend and backend development</span
+            >
+            — combining sleek UI/UX with robust server-side logic to deliver
+            high-performance, scalable solutions.
+          </p>
+          <p class="text-base md:text-lg lg:text-xl text-gray-400 mb-6">
+            Using technologies like
+            <span
+              class="text-base md:text-lg lg:text-xl text-grey-400 mb-6 text-white font-semibold"
+              >HTML, CSS, JavaScript, Node.js, Express, MongoDB,</span
+            >
+            and more, we craft websites and web apps that are not only visually
+            stunning but also secure, fast, and feature-rich.
+          </p>
+          <p class="text-base md:text-lg lg:text-xl text-gray-400 mb-6">
+            We focus on
+            <span
+              class="text-base md:text-lg lg:text-xl text-grey-400 mb-6 text-white font-semibold"
+              >quality, performance, and long-term maintainability</span
+            >
+            ensuring your product works flawlessly from front to back.
+          </p>
+          <ul
+            class="text-grey-300 text-base md:text-lg lg:text-xl text-grey-400 mb-6 sm:text-center"
+          >
+            <li>Clean & Modern Design</li>
+            <li>Fully Responsive Layout</li>
+            <li>Fast & Scalable Backend</li>
+            <li>RESTful APIs & Database Integration</li>
+            <li>Pixel-Perfect Implementation from Figma or PSD</li>
+          </ul>
+          <a
+            href="pricing.html"
+            class="inline-block bg-[rgb(255,115,18)] hover:bg-[rgb(250,204,21)] text-black font-semibold py-3 px-6 rounded-lg shadow-md transition text-sm md:text-base lg:text-lg"
+          >
+            Let's Work Together
+          </a>
+        </div>
+
+        <!-- Optional Social Links -->
+        <div
+          class="mt-10 flex justify-center gap-6"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <a
+            href="https://www.fiverr.com/codexa696"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:scale-110 transition-transform duration-300"
+          >
+            <picture>
+              <source
+                srcset="Assets/Images/fiverr-icon.avif"
+                type="image/avif"
+                class="w-8 h-8"
+              />
+              <source
+                srcset="Assets/Images/fiverr-icon.webp"
+                type="image/webp"
+                class="w-8 h-8"
+              />
+              <img
+                src="Assets/Images/fiverr-icon.svg"
+                alt="Fiverr"
+                class="w-8 h-8"
+              />
+            </picture>
+          </a>
+          <a
+            href="https://github.com/CodexaForge"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:scale-110 transition-transform duration-300"
+          >
+            <img
+              src="Assets/Images/github-icon.png"
+              alt="GitHub"
+              class="w-8 h-8"
+              loading="lazy"
+            />
+          </a>
+        </div>
+      </section>
+      <section id="services" class="py-16">
+        <div class="text-center mb-12" data-aos="fade-down">
+          <h2
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-4 text-center text-[rgb(250,204,21)]"
+          >
+            Our Services
+          </h2>
+          <p class="text-base md:text-lg lg:text-xl text-gray-400 mb-6">
+            High-quality full-stack websites tailored to your business needs
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 max-w-6xl mx-auto px-4"
+        >
+          <!-- Service Card 1 -->
+          <div
+            class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none p-6"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/web-design.png"
+              class="mb-4 w-10 h-10 invert"
+              alt="Web Design"
+            />
+            <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+              Custom Website Design
+            </h3>
+            <p class="text-white">Modern, clean, and responsive designs.</p>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div
+            class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none p-6"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/laptop.png"
+              class="mb-4 w-10 h-10 invert"
+              alt="Landing Page"
+            />
+            <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+              Landing Pages
+            </h3>
+            <p class="text-white">
+              High-converting, fast-loading landing pages to promote your
+              services.
+            </p>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div
+            class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none p-6"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/maintenance.png"
+              class="mb-4 w-10 h-10 invert"
+              alt="Maintenance"
+            />
+            <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+              Website Maintenance
+            </h3>
+            <p class="text-white">
+              Fixes, updates, and improvements for your existing website.
+            </p>
+          </div>
+          <!-- Service Card 4: Backend Development -->
+          <div
+            class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none p-6"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/server.png"
+              class="mb-4 w-10 h-10 invert"
+              alt="Backend Development"
+            />
+            <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+              Backend Development
+            </h3>
+            <p class="text-white">
+              Build secure, scalable servers and APIs using Node.js and Express.
+            </p>
+          </div>
+
+          <!-- Service Card 5: Database Integration -->
+          <div
+            class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none p-6"
+            data-aos="fade-up"
+            data-aos-delay="500"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/database.png"
+              class="mb-4 w-10 h-10 invert"
+              alt="Database Integration"
+            />
+            <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+              Database Integration
+            </h3>
+            <p class="text-white">
+              Structured data solutions with MongoDB for dynamic apps.
+            </p>
+          </div>
+
+          <!-- Service Card 6: Authentication Systems -->
+          <div
+            class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none p-6"
+            data-aos="fade-up"
+            data-aos-delay="600"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/lock-2.png"
+              class="mb-4 w-10 h-10 invert"
+              alt="Authentication"
+            />
+            <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+              User Authentication
+            </h3>
+            <p class="text-white">
+              Secure login systems using JWT, sessions, or OAuth for web
+              applications.
+            </p>
+          </div>
+
+          <!-- Service Card 7: Deployment & Hosting -->
+          <div
+            class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none p-6"
+            data-aos="fade-up"
+            data-aos-delay="700"
+          >
+            <img
+              src="https://img.icons8.com/ios/50/cloud.png"
+              class="mb-4 w-10 h-10 invert"
+              alt="Deployment"
+            />
+            <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+              Deployment & Hosting
+            </h3>
+            <p class="text-white">
+              We deploy full-stack apps on platforms like Vercel, Netlify, and
+              VPS with SSL.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="portfolio" class="py-16">
+        <div class="max-w-7xl mx-auto px-6">
+          <!-- Heading -->
+          <h2
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-20 text-center text-[rgb(250,204,21)]"
+          >
+            Our Portfolio
+          </h2>
+
+          <!-- Project Grid -->
+          <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Project Card -->
+            <div
+              class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none"
+            >
+              <picture class="block w-full max-w-5xl mx-auto">
+                <source srcset="Assets/Images/Image-1.avif" type="image/avif" />
+                <source srcset="Assets/Images/Image-1.webp" type="image/webp" />
+                <img
+                  src="Assets/Images/Image-1.png"
+                  alt="Project Screenshot"
+                  class="w-full h-auto object-contain"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+
+              <div class="p-5 bg-[#101010] text-white">
+                <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                  Modern Portfolio
+                </h3>
+                <p class="text-sm mb-3">
+                  A sleek, responsive portfolio website made with HTML, CSS, and
+                  JavaScript.
+                </p>
+                <p class="text-sm mb-2">Tech Stack: HTML • CSS • JavaScript</p>
+                <div class="flex gap-4 text-sm text-blue-600 font-medium"></div>
+              </div>
+            </div>
+
+            <!-- Repeat Card -->
+            <div
+              class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none"
+            >
+              <picture>
+                <source srcset="Assets/Images/Image-3.avif" type="image/avif" />
+                <source srcset="Assets/Images/Image-3.webp" type="image/webp" />
+                <img
+                  src="Assets/Images/Image-3.png"
+                  alt="Project Screenshot"
+                  class="w-full h-auto object-cover"
+                />
+              </picture>
+              <div class="p-5 bg-[#101010] text-white">
+                <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                  Restaurant Website
+                </h3>
+                <p class="text-sm mb-3">
+                  A simple and elegant website for a local restaurant.
+                </p>
+                <p class="text-sm mb-2">Tech Stack: HTML • CSS • JavaScript</p>
+                <div class="flex gap-4 text-sm text-blue-600 font-medium"></div>
+              </div>
+            </div>
+
+            <div
+              class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden cursor-pointer select-none"
+            >
+              <picture>
+                <source srcset="Assets/Images/Image-2.avif" type="image/avif" />
+                <source srcset="Assets/Images/Image-2.webp" type="image/webp" />
+                <img
+                  src="Assets/Images/Image-2.png"
+                  alt="Project Screenshot"
+                  class="w-full h-auto object-cover"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="p-5 bg-[#101010] text-white">
+                <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                  Landing Page
+                </h3>
+                <p class="text-sm mb-3">
+                  A responsive product landing page with CTA and clean design.
+                </p>
+                <p class="text-sm mb-2">Tech Stack: HTML • CSS • JavaScript</p>
+                <div class="flex gap-4 text-sm text-blue-600 font-medium"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Call-to-Action -->
+          <div class="text-center mt-12">
+            <a
+              href="https://www.fiverr.com/codexa696"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-[rgb(255,115,18)] hover:bg-yellow-500 text-black font-semibold py-3 px-8 rounded-full transition-all duration-300"
+            >
+              Order Your Website Now on Fiverr
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="py-16">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+          <h2
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-4 text-center text-[rgb(250,204,21)]"
+          >
+            Why Choose Me?
+          </h2>
+          <p class="text-base md:text-lg lg:text-xl text-gray-400 mb-6">
+            We specialize in building fast, beautiful, and responsive websites
+            that reflect your brand and deliver results.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="bg-[#1a1a1a] p-6 rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+            >
+              <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                Clean & Modern Design
+              </h3>
+              <p class="text-gray-400">
+                Visually stunning websites tailored to your brand and vision.
+              </p>
+            </div>
+
+            <div
+              class="bg-[#1a1a1a] p-6 rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+            >
+              <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                Fully Responsive
+              </h3>
+              <p class="text-gray-400">
+                Optimized for mobile, tablet, and desktop — perfect on every
+                screen.
+              </p>
+            </div>
+
+            <div
+              class="bg-[#1a1a1a] p-6 rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+            >
+              <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                Fast Loading
+              </h3>
+              <p class="text-gray-400">
+                Speed matters! Your website will load in a flash.
+              </p>
+            </div>
+
+            <div
+              class="bg-[#1a1a1a] p-6 rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+            >
+              <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                SEO Ready
+              </h3>
+              <p class="text-gray-400">
+                Built with SEO best practices to help you get found online.
+              </p>
+            </div>
+
+            <div
+              class="bg-[#1a1a1a] p-6 rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+            >
+              <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                Unique & Custom
+              </h3>
+              <p class="text-gray-400">
+                No copy-paste templates. Your website will be one of a kind.
+              </p>
+            </div>
+
+            <div
+              class="bg-[#1a1a1a] p-6 rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+            >
+              <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+                Reliable Support
+              </h3>
+              <p class="text-gray-400">
+                I'm here even after delivery to ensure everything runs smoothly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-12 px-4 md:px-16" id="faq">
+        <div class="max-w-4xl mx-auto">
+          <h2
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-20 text-center text-[rgb(250,204,21)]"
+          >
+            Frequently Asked Questions
+          </h2>
+
+          <div class="space-y-4">
+            <!-- FAQ Item -->
+            <div class="border border-gray-700 rounded-lg overflow-hidden">
+              <button
+                class="w-full text-left px-6 py-4 bg-gray-900 hover:bg-gray-800 text-white font-semibold flex justify-between items-center faq-toggle"
+              >
+                <span>1. What services do you offer?</span>
+                <svg
+                  class="w-5 h-5 transition-transform duration-200 transform rotate-0 text-gray-300"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+              <div class="px-6 py-4 hidden text-gray-300 bg-gray-800">
+                We offer complete full-stack web development services tailored
+                to your business needs. Our expertise spans both frontend and
+                backend development, allowing us to build clean, modern, and
+                fully responsive websites and web applications from the ground
+                up. On the frontend, we use HTML, CSS, JavaScript, and
+                frameworks like Tailwind CSS to create intuitive user
+                interfaces. On the backend, we develop powerful and scalable
+                server-side solutions using Node.js, Express.js, and MongoDB.
+                Whether you need a dynamic website, a custom web application,
+                API integration, or end-to-end deployment, we provide
+                professional solutions that are fast, secure, and optimized for
+                performance across all devices.
+              </div>
+            </div>
+
+            <div class="border border-gray-700 rounded-lg overflow-hidden">
+              <button
+                class="w-full text-left px-6 py-4 bg-gray-900 hover:bg-gray-800 text-white font-semibold flex justify-between items-center faq-toggle"
+              >
+                <span>2. Will my website be mobile-friendly?</span>
+                <svg
+                  class="w-5 h-5 transition-transform duration-200 transform rotate-0"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+              <div class="px-6 py-4 hidden text-gray-300 bg-gray-800">
+                Absolutely. Every website we develop is fully responsive,
+                ensuring a seamless experience across all devices — including
+                desktops, tablets, and smartphones. As full-stack developers, we
+                implement responsive design principles from both the frontend
+                and backend, optimizing layout, performance, and functionality
+                for all screen sizes. Whether it's a marketing website or a
+                complex web application, we ensure your site looks polished,
+                loads fast, and works flawlessly on any device.
+              </div>
+            </div>
+
+            <div class="border border-gray-700 rounded-lg overflow-hidden">
+              <button
+                class="w-full text-left px-6 py-4 bg-gray-900 hover:bg-gray-800 text-white font-semibold flex justify-between items-center faq-toggle"
+              >
+                <span>3. What do you need from me to get started?</span>
+                <svg
+                  class="w-5 h-5 transition-transform duration-200 transform rotate-0"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+              <div class="px-6 py-4 hidden text-gray-300 bg-gray-800">
+                To begin your project, we’ll need the following: Website content
+                (text, images, videos, or product information you'd like to
+                include) Your logo and brand assets (including brand colors,
+                fonts, or style guides if available) Design inspiration or
+                references (websites you like or features you'd want to include)
+                Any specific functionality requirements (such as forms, user
+                logins, dashboards, or integrations) Access credentials, if
+                we're working on an existing domain, server, or CMS With this
+                information, we can efficiently plan, design, and develop a
+                responsive, full-stack solution tailored to your needs.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="text-white py-16 px-6">
+        <div class="max-w-3xl mx-auto text-center">
+          <h2
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-4 text-center text-[rgb(250,204,21)]"
+          >
+            Let's Work Together
+          </h2>
+          <p class="text-base md:text-lg lg:text-xl text-gray-400 mb-6">
+            Have a project or idea you'd like to discuss? Fill out the form
+            below or message us directly!
+          </p>
+
+          <form class="space-y-6">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-[rgb(250,204,21)]"
+              required
+            />
+            <input
+              type="email"
+              placeholder="Your Email"
+              class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-[rgb(250,204,21)]"
+              required
+            />
+            <textarea
+              rows="5"
+              placeholder="Your Message"
+              class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-[rgb(250,204,21)]"
+              required
+            ></textarea>
+            <button
+              type="submit"
+              class="inline-block bg-[rgb(255,115,18)] hover:bg-[rgb(250,204,21)] text-black font-semibold py-3 px-6 rounded-lg shadow-md transition text-sm md:text-base lg:text-lg"
+            >
+              Send Message
+            </button>
+          </form>
+
+          <div class="mt-10 text-sm text-gray-400">
+            Or contact us directly:
+            <br />
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-6 h-6 inline-block text-[rgb(250,204,21)] mr-2"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M16 4H8a4 4 0 00-4 4v8a4 4 0 004 4h8a4 4 0 004-4V8a4 4 0 00-4-4zm0 4l-4 4-4-4"
+              />
+            </svg>
+            <a
+              href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSKkkLVsGFsmZLxmWWDDHLmFWJlZMFnQnXmXnJpgzdmzbzjQbCZFdrBQKJZQllSttncZPqbc"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline"
+              >codexa696@gmail.com</a
+            >
+            <br />
+            <picture>
+              <source
+                srcset="Assets/Images/fiverr-icon.avif"
+                type="image/avif"
+                class="w-6 h-6"
+              />
+              <source
+                srcset="Assets/Images/fiverr-icon.webp"
+                type="image/webp"
+                class="w-6 h-6"
+              />
+              <img
+                src="Assets/Images/fiverr-icon.svg"
+                alt="Fiverr icon"
+                class="w-6 h-6 inline mr-2"
+              />
+            </picture>
+            <a
+              href="https://fiverr.com/codexa696"
+              class="underline"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Order via Fiverr</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- <section class="text-white py-16 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+          <h2
+            class="text-[26px] md:text-5xl lg:text-6xl font-bold mb-12 text-center text-[rgb(250,204,21)]"
+          >
+            Meet Our Team
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+            Hassan Haider
+            <div
+              class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden p-6 text-center select-none"
+            >
+              <img
+                src="Assets/Images/hassan.png"
+                alt="Hassan Haider"
+                class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-indigo-500 object-cover"
+                loading="lazy"
+              />
+              <h3 class="text-xl font-semibold">Hassan Haider</h3>
+              <p class="text-indigo-400 text-sm">Lead Full-Stack Developer</p>
+              <p class="mt-3 text-gray-300 text-sm">
+                Hassan is an expert in using the MERN stack to create scalable
+                web applications. He has a strong interest in performance, clean
+                code, and designing smooth user interfaces.
+              </p>
+            </div>
+
+            Moosa Raza
+            <div
+              class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden p-6 text-center select-none"
+            >
+              <img
+                src=""
+                alt="Moosa Raza"
+                class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-indigo-500 object-cover"
+              />
+              <h3 class="text-xl font-semibold">Moosa Raza</h3>
+              <p class="text-indigo-400 text-sm">Graphic Designer</p>
+              <p class="mt-3 text-gray-300 text-sm">
+                Moosa uses powerful imagery and branding to make concepts come
+                to life. He manages everything from UI mockups to logos with an
+                acute attention to detail and design.
+              </p>
+            </div>
+
+            Jawwad Abbas
+            <div
+              class="bg-[#101010] text-white rounded-xl shadow-md hover:shadow-[0_0_25px_rgb(250,204,21)] hover:scale-105 transition duration-300 overflow-hidden p-6 text-center select-none"
+            >
+              <img
+                src=""
+                alt="Jawwad Abbas"
+                class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-indigo-500 object-cover"
+              />
+              <h3 class="text-xl font-semibold">Jawwad Abbas</h3>
+              <p class="text-indigo-400 text-sm">Tech Expert</p>
+              <p class="mt-3 text-gray-300 text-sm">
+                Jawwad is a multifaceted tech specialist with extensive
+                expertise in automation, infrastructure, and contemporary
+                development tools. Behind the scenes, he makes sure the
+                technology functions properly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section> -->
+    </main>
+    <footer
+      class="bg-gray-950 text-gray-300 pt-12 pb-8 px-6 border-t border-gray-800"
+    >
+      <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+        <!-- Company Info -->
+        <div>
+          <h2 class="text-2xl font-bold text-yellow-400">CodexaForge</h2>
+          <p class="mt-2 text-sm text-gray-400">
+            Crafting digital experiences that inspire. Professional web
+            development and design tailored for your brand.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-xl font-semibold mb-2 text-indigo-400">
+            Quick Links
+          </h3>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="#hero" class="hover:text-yellow-400 transition">Home</a>
+            </li>
+            <li>
+              <a href="#services" class="hover:text-yellow-400 transition"
+                >Services</a
+              >
+            </li>
+            <li>
+              <a href="#portfolio" class="hover:text-yellow-400 transition"
+                >Portfolio</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="hover:text-yellow-400 transition"
+                >Contact</a
+              >
+            </li>
+            <li>
+              <a href="pricing.html" class="hover:text-yellow-400 transition"
+                >Pricing</a
+              >
+            </li>
+            <li>
+              <a href="terms.html" class="hover:text-yellow-400 transition"
+                >Terms & Conditions</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social & Contact -->
+        <div>
+          <h3 class="text-xl font-semibold mb-2 text-indigo-400">Connect</h3>
+          <div class="flex space-x-4 text-lg">
+            <a href="#" aria-label="Facebook" class="hover:text-yellow-400"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Twitter" class="hover:text-yellow-400"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" aria-label="Instagram" class="hover:text-yellow-400"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="LinkedIn" class="hover:text-yellow-400"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+          <p class="text-sm text-gray-400">
+            Email:
+            <a
+              href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQbgJRqckWntwtKWpmjhMspThhT?compose=new"
+              class="hover:text-yellow-400"
+              >codexa696@gmail.com</a
+            >
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="mt-10 border-t border-gray-800 pt-6 text-center text-sm text-gray-500"
+      >
+        &copy; <span id="year"></span> CodexaForge LLP All rights reserved.
+      </div>
+    </footer>
+
+    <!-- Font Awesome for icons -->
+    <script
+      src="https://kit.fontawesome.com/a2e0e6a84a.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="index.js" defer></script>
+  </body>
+</html>

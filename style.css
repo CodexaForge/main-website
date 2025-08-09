@@ -1,0 +1,36 @@
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.cursor {
+    animation: blink 1s step-start infinite;
+}
+
+@keyframes navbar-slide-reveal {
+    0% {
+        width: 0;
+        opacity: 0;
+        transform: translateX(-50%);
+    }
+
+    100% {
+        width: 100%;
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.animate-navbar-slide-reveal {
+    width: 0;
+    opacity: 0;
+    animation: navbar-slide-reveal 4s ease-out forwards;
+    overflow: hidden;
+}
